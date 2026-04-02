@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Tic Tac Toe - Setup</title>
+    <meta name="description" content="A modern, beautifully designed Tic Tac Toe game with options for Normal or Ultimate modes and 2 Player or AI options.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+    </div>
+
+    <!-- Setup Menu -->
+    <div id="setup-menu" class="glass-panel">
+        <h2>Game Setup</h2>
+        
+        <div class="setup-section">
+            <h3>Game Type</h3>
+            <div class="toggle-group">
+                <input type="radio" id="mode-normal" name="game-type" value="normal">
+                <label for="mode-normal">Normal (3x3)</label>
+                
+                <input type="radio" id="mode-ultimate" name="game-type" value="ultimate" checked>
+                <label for="mode-ultimate">Ultimate (9x9)</label>
+            </div>
+        </div>
+
+        <div class="setup-section">
+            <h3>Opponent</h3>
+            <div class="toggle-group">
+                <input type="radio" id="opp-pvp" name="opponent" value="pvp" checked>
+                <label for="opp-pvp">2 Player</label>
+                
+                <input type="radio" id="opp-pvc" name="opponent" value="pvc">
+                <label for="opp-pvc">Computer AI</label>
+            </div>
+        </div>
+
+        <div class="setup-section" id="difficulty-section" style="display: none;">
+            <h3>AI Difficulty</h3>
+            <div class="toggle-group">
+                <input type="radio" id="diff-basic" name="difficulty" value="basic" checked>
+                <label for="diff-basic">Basic</label>
+                
+                <input type="radio" id="diff-medium" name="difficulty" value="medium">
+                <label for="diff-medium">Medium</label>
+
+                <input type="radio" id="diff-hard" name="difficulty" value="hard">
+                <label for="diff-hard">Hard</label>
+            </div>
+        </div>
+
+        <button id="start-btn" class="primary-btn">Start Game</button>
+    </div>
+
+    <script src="menu.js"></script>
+</body>
+</html>
